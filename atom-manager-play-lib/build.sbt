@@ -2,7 +2,7 @@ import BuildVars._
 
 name := "atom-manager-play"
 
-val jacksonVersion = "2.18.11"
+val jacksonVersion = "2.18.12"
 
 dependencyOverrides ++= Seq(
   "ch.qos.logback" % "logback-core" % "1.5.34",
